@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:55:49.152640+00:00",
+  "generated_at": "2026-12-20T21:29:57.290432+00:00",
   "metrics": {
     "vix": {
       "symbol": ".VIX",
@@ -17,7 +17,7 @@
       "format": "number",
       "status": "neutral",
       "interpretation": "正常波动",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "spy": {
       "symbol": "SPY",
@@ -35,7 +35,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "rsp": {
       "symbol": "RSP",
@@ -53,7 +53,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "iwm": {
       "symbol": "IWM",
@@ -71,7 +71,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "hyg": {
       "symbol": "HYG",
@@ -89,7 +89,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "jnk": {
       "symbol": "JNK",
@@ -107,7 +107,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "tnx": {
       "symbol": "US10Y",
@@ -125,25 +125,25 @@
       "format": "yield",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "dxy": {
       "symbol": ".DXY",
-      "latest": 106.441,
-      "previous": 106.045,
+      "latest": 106.292,
+      "previous": 106.292,
       "five_ago": 105.493,
-      "one_day_pct": 0.37,
-      "five_day_pct": 0.898637824310633,
-      "one_day_change": 0.3960000000000008,
-      "five_day_change": 0.9480000000000075,
-      "open": 106.048,
-      "date": "2026-12-18T16:59:58.000-0500",
+      "one_day_pct": 0.0,
+      "five_day_pct": 0.7573962253419664,
+      "one_day_change": 0.0,
+      "five_day_change": 0.7990000000000066,
+      "open": 0.0,
+      "date": "2026-12-18T00:00:00.000-0500",
       "source": "CNBC quote",
       "name": "美元指数 DXY",
       "format": "number",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "gold": {
       "symbol": "@GC.1",
@@ -161,7 +161,7 @@
       "format": "price",
       "status": "neutral",
       "interpretation": "参考趋势",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "fear_greed": {
       "latest": 40.4285714285714,
@@ -176,7 +176,7 @@
       "name": "Fear & Greed",
       "status": "neutral",
       "interpretation": "偏恐惧",
-      "fetched_at": "2026-12-20T17:55:49.152640+00:00"
+      "fetched_at": "2026-12-20T21:29:57.290432+00:00"
     },
     "hy_spread": {
       "series": "BAMLH0A0HYM2",
